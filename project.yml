@@ -1,0 +1,18 @@
+name: PhonePad
+options:
+  bundleIdPrefix: com.phonepad
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  PhonePad:
+    type: application
+    platform: iOS
+    sources:
+      - PhonePad
+    settings:
+      base:
+        INFOPLIST_FILE: PhonePad/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.phonepad.controller
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
